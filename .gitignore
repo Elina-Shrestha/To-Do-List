@@ -1,0 +1,46 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+
+# Unit test / coverage
+.coverage
+.pytest_cache/
+
+
+# Jupyter
+.ipynb_checkpoints
+
+
+# IDE
+.vscode/
+.idea/
+
+
+# Logs and databases
+*.log
+*.db
+*.sqlite3
+
+
+# Environment variables
+.env
+
+
+# OS
+.DS_Store
+Thumbs.db

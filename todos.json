@@ -1,0 +1,14 @@
+[
+    {
+        "task": "Complete CustomZee",
+        "done": false,
+        "priority": "High",
+        "due_date": "2025-09-27"
+    },
+    {
+        "task": "Start dieting",
+        "done": false,
+        "priority": "Medium",
+        "due_date": "2025-10-01"
+    }
+]
